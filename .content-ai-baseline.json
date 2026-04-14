@@ -1,0 +1,256 @@
+{
+  "nav": {
+    "logo": "Flowpay",
+    "links": [
+      {
+        "label": "Features",
+        "href": "#features"
+      },
+      {
+        "label": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "label": "Docs",
+        "href": "#"
+      },
+      {
+        "label": "Blog",
+        "href": "#"
+      }
+    ],
+    "cta": {
+      "login": "Sign in",
+      "signup": "Start now →"
+    }
+  },
+  "hero": {
+    "badge": "Now in public beta",
+    "title": "Financial infrastructure for the internet",
+    "subtitle": "Millions of companies of all sizes—from startups to Fortune 500s—use Flowpay to accept payments, send payouts, and manage their businesses online.",
+    "ctaPrimary": "Start your integration",
+    "ctaSecondary": "Contact sales",
+    "stats": [
+      {
+        "value": "250M+",
+        "label": "API requests daily"
+      },
+      {
+        "value": "135+",
+        "label": "Currencies supported"
+      },
+      {
+        "value": "99.99%",
+        "label": "Uptime guarantee"
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80"
+  },
+  "features": {
+    "badge": "Platform",
+    "title": "Everything you need to build great products",
+    "subtitle": "A fully integrated suite of financial and payment products that provide value to the world's best companies.",
+    "items": [
+      {
+        "icon": "Zap",
+        "title": "Payments",
+        "description": "Accept payments from anywhere in the world with a single integration. Support 135+ currencies and 40+ payment methods out of the box."
+      },
+      {
+        "icon": "Shield",
+        "title": "Fraud Prevention",
+        "description": "Radar uses machine learning trained on millions of transactions to catch fraud before it hits your balance sheet."
+      },
+      {
+        "icon": "Globe",
+        "title": "Global Payouts",
+        "description": "Send fast and inexpensive payouts to your users, contractors, or service providers in 60+ countries."
+      },
+      {
+        "icon": "BarChart3",
+        "title": "Revenue Analytics",
+        "description": "Gain real-time visibility into your revenue, churn, and growth metrics. Powerful dashboards built for scale."
+      },
+      {
+        "icon": "Code2",
+        "title": "Developer First",
+        "description": "Beautiful API design with detailed documentation, client libraries in every major language, and webhooks."
+      },
+      {
+        "icon": "Lock",
+        "title": "Enterprise Security",
+        "description": "PCI-DSS Level 1 certified. All data is encrypted in transit and at rest. SOC 2 Type II compliant."
+      }
+    ]
+  },
+  "pricing": {
+    "badge": "Pricing",
+    "title": "Simple, transparent pricing",
+    "subtitle": "No hidden fees. No setup costs. Cancel anytime.",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$0",
+        "period": "/ month",
+        "description": "Perfect for side projects and early-stage startups.",
+        "highlight": false,
+        "features": [
+          "Up to $10K / month volume",
+          "2.9% + 30¢ per transaction",
+          "Basic fraud protection",
+          "3 team members",
+          "Community support",
+          "Standard API access"
+        ],
+        "cta": "Get started free"
+      },
+      {
+        "name": "Growth",
+        "price": "$49",
+        "period": "/ month",
+        "description": "For growing businesses that need advanced features.",
+        "highlight": true,
+        "badge": "Most popular",
+        "features": [
+          "Up to $500K / month volume",
+          "2.5% + 25¢ per transaction",
+          "Radar fraud detection",
+          "20 team members",
+          "Priority email support",
+          "Webhooks & advanced API"
+        ],
+        "cta": "Start free trial"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "period": "",
+        "description": "Tailored for large-scale platforms and marketplaces.",
+        "highlight": false,
+        "features": [
+          "Unlimited volume",
+          "Negotiated rates",
+          "Custom fraud rules",
+          "Unlimited team members",
+          "Dedicated account manager",
+          "SLA & custom contracts"
+        ],
+        "cta": "Contact sales"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to get started?",
+    "subtitle": "Join 2 million+ businesses already using Flowpay. Set up your account in minutes—no credit card required.",
+    "ctaPrimary": "Create your account",
+    "ctaSecondary": "Talk to an expert",
+    "note": "14-day free trial on Growth plan. No credit card required."
+  },
+  "footer": {
+    "logo": "Flowpay",
+    "tagline": "Financial infrastructure for the internet.",
+    "columns": [
+      {
+        "heading": "Products",
+        "links": [
+          {
+            "label": "Payments",
+            "href": "#"
+          },
+          {
+            "label": "Billing",
+            "href": "#"
+          },
+          {
+            "label": "Radar",
+            "href": "#"
+          },
+          {
+            "label": "Connect",
+            "href": "#"
+          },
+          {
+            "label": "Terminal",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "heading": "Developers",
+        "links": [
+          {
+            "label": "Documentation",
+            "href": "#"
+          },
+          {
+            "label": "API Reference",
+            "href": "#"
+          },
+          {
+            "label": "Status",
+            "href": "#"
+          },
+          {
+            "label": "Changelog",
+            "href": "#"
+          },
+          {
+            "label": "GitHub",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "heading": "Company",
+        "links": [
+          {
+            "label": "About",
+            "href": "#"
+          },
+          {
+            "label": "Blog",
+            "href": "#"
+          },
+          {
+            "label": "Careers",
+            "href": "#"
+          },
+          {
+            "label": "Press",
+            "href": "#"
+          },
+          {
+            "label": "Contact",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "heading": "Legal",
+        "links": [
+          {
+            "label": "Privacy",
+            "href": "#"
+          },
+          {
+            "label": "Terms",
+            "href": "#"
+          },
+          {
+            "label": "Cookie policy",
+            "href": "#"
+          },
+          {
+            "label": "Licenses",
+            "href": "#"
+          },
+          {
+            "label": "Security",
+            "href": "#"
+          }
+        ]
+      }
+    ],
+    "bottom": "© 2025 Flowpay, Inc. All rights reserved."
+  }
+}
